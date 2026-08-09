@@ -5,8 +5,8 @@
 **Sinh viên thực hiện**
 | MSSV | Họ và tên |
 |---|---|
-| | Huỳnh Võ Gia Bảo |
-| | Nguyễn Thế Bảo |
+| | Huỳnh Võ Gia Bảo | DOCUMENT REPORT
+| | Nguyễn Thế Bảo | DESIGN AND IMPLEMENTED
 
 **GVHD:** PGS.TS. Phan Văn Ca
 
