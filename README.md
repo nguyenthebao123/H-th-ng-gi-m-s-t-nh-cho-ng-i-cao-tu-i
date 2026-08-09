@@ -3,10 +3,10 @@
 Đồ án môn học **RTOS** – Khoa Điện – Điện tử, Bộ môn Công nghệ Kỹ thuật Máy tính – Truyền thông (CCE), Trường Đại học Sư phạm Kỹ thuật TP.HCM (HCMUTE).
 
 **Sinh viên thực hiện**
-| MSSV | Họ và tên |
-|---|---|
-| | Huỳnh Võ Gia Bảo | DOCUMENT REPORT
-| | Nguyễn Thế Bảo | DESIGN AND IMPLEMENTED
+| MSSV | Họ và tên |Vai trò|
+|---|---|---|
+| | Huỳnh Võ Gia Bảo | Viết báo cáo (Report Writing) |
+| | Nguyễn Thế Bảo | Thiết kế & triển khai hệ thống (Design & Implementation) |
 
 **GVHD:** PGS.TS. Phan Văn Ca
 
